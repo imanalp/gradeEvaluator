@@ -1,56 +1,28 @@
-# GradeEvaluator 🎓
+# C# Grade Evaluator
 
-[![Language](https://img.shields.io/badge/Language-C%23-blue)](https://docs.microsoft.com/en-us/dotnet/csharp/) 
-[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+A console exercise that maps an integer score to a descriptive grade using `if`/`else if`. The intended input range is 0–100.
 
-A *professional and beginner-friendly C# Grade Evaluator* program that converts a student's numeric score (0–100) into a descriptive grade using clean if/else logic.  
-Includes *input validation* and clear descriptive outputs.
+## Run locally
 
----
+1. Clone this repository and open `gradeEvaluator.slnx` in a version of Visual Studio that supports the solution format.
+2. Install the .NET Framework 4.7.2 targeting pack if Visual Studio requests it.
+3. Run with **Ctrl+F5** and follow the console prompts.
 
-## 🚀 Features
+Source: [Program.cs](gradeEvaluator/Program.cs).
 
-- Converts numeric scores into *descriptive grades*:
-  - *Excellent* – top performance  
-  - *Good* – above average  
-  - *Average* – satisfactory  
-  - *Below Average* – needs improvement  
-  - *Fail* – unsatisfactory  
-- Validates user input to prevent invalid or out-of-range numbers  
-- Fully console-based, lightweight, and beginner-friendly  
-- Clean and readable code for learning purposes
+## Example
 
----
+```text
+Input: 87
+Output: Good
+```
 
-## 💻 How to Use
+## Behavior and limitations
 
-1. *Clone the repository:*
+Grade bands: 0–59 Fail, 60–69 Below Average, 70–79 Average, 80–89 Good, and 90–100 Excellent.
 
-```bash
-git clone https://github.com/imanalp/GradeEvaluator.git
-2.	Open the project in Visual Studio or any C# IDE.
-3.	Run the program and follow prompts:
-Enter student's score: 87
-Grade: Good
-•	Invalid input example:
-Enter student's score: 150
-Please enter a valid number between 0 and 100.
-🧩 Key Concepts Demonstrated
-	•	if / else conditional logic
-	•	Input validation using TryParse
-	•	Clean code practices: readable variable names, organized structure, clear output
-📈 Potential Improvements
-	•	Add continuous grade evaluations without restarting the program
-	•	Implement GUI version for more interactivity
-	•	Store results in a file or database for record keeping
-📂 Repository Structure
-GradeEvaluator/
-├── Program.cs        # Main program code
-├── README.md         # Project documentation
-└── .gitignore        # Ignore compiled binaries
-🤝 Contributing
+Known limitations: negative integers currently return `Fail`, numbers above 100 return `out of range`, and non-integer input is not handled.
 
-Fork this repository, make improvements, and submit a pull request. Contributions and suggestions are always welcome!
-⚡ License
+## License
 
-This project is open-source and licensed under the MIT License.
+MIT, as noted in the previous README. No separate `LICENSE` file is currently included.
